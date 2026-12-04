@@ -1,0 +1,42 @@
+{
+  "1": {
+    "p": 3,
+    "backbone": 25,
+    "estimator": 47,
+    "total": 84,
+    "mflops": 0.84,
+    "memory_states": 5
+  },
+  "2": {
+    "p": 6,
+    "backbone": 25,
+    "estimator": 84,
+    "total": 121,
+    "mflops": 1.21,
+    "memory_states": 8
+  },
+  "3": {
+    "p": 10,
+    "backbone": 25,
+    "estimator": 130,
+    "total": 167,
+    "mflops": 1.67,
+    "memory_states": 12
+  },
+  "4": {
+    "p": 15,
+    "backbone": 25,
+    "estimator": 185,
+    "total": 222,
+    "mflops": 2.22,
+    "memory_states": 17
+  },
+  "5": {
+    "p": 21,
+    "backbone": 25,
+    "estimator": 249,
+    "total": 286,
+    "mflops": 2.86,
+    "memory_states": 23
+  }
+}

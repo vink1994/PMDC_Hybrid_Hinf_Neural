@@ -1,0 +1,9 @@
+numpy>=1.26
+scipy>=1.11
+control>=0.10.1
+slycot>=0.6
+cvxpy>=1.5
+clarabel>=0.7
+matplotlib>=3.8
+numba>=0.60
+pytest>=8
