@@ -1,0 +1,11 @@
+{
+  "_comment": "Nominal parameters of the converter-fed PMDC pitch-actuator benchmark. Replace with nameplate/identified values if available and rerun run_all.py.",
+  "motor": {"Ra": 0.8, "La": 2.0e-3, "K": 0.06, "J": 2.0e-4, "B": 1.0e-4},
+  "converter": {"Vin": 24.0, "Lf": 2.0e-3, "Cf": 470e-6, "rL": 0.05, "dmax": 0.95, "Imax": 10.0},
+  "drive": {"Ng": 500.0, "eta": 0.85},
+  "load": {"cm": 0.42, "Tf": 0.01, "ws": 2.0, "a3p": 0.15, "Omega_rotor": 12.0, "_cm_units": "blade pitching moment per (m/s)^2, N m s^2/m^2"},
+  "sensors": {"sig_w": 0.1, "sig_i": 0.05, "sig_v": 0.3, "tau_anemo": 0.2, "delay_samples": 1},
+  "timing": {"dt": 2.5e-5, "Ts": 1.0e-4},
+  "uncertainty": {"rel": 0.20},
+  "wind": {"Vhub": 11.0, "TI": 0.15, "Lk": 340.2, "gust_t0": 3.0, "gust_T": 10.5, "V1": 42.5, "D": 7.0, "zhub": 18.0}
+}

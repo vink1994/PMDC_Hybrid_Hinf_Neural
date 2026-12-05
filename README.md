@@ -5,6 +5,8 @@ This repository holds the simulation package for the manuscript
 > **Hybrid H∞ Robust and Neural Adaptive Disturbance Compensation Control for PMDC Motor in Wind Turbine Applications**
 > Yogitha S K, Sreenath K, Nasreen Taj M, Sunil T D. *International Journal of Intelligent Engineering and Systems* (revised manuscript).
 
+> **Round 2 (revised manuscript, IJIES 20267933).** Every number in the Round-2 revised manuscript comes from the package in [`round2/`](round2/README.md). That package has matched 160-candidate tuning budgets for all seven controllers, tuning and evaluation scenarios kept separate, sensor-matched baselines (AO-SMC 2026, PI + DOB, LADRC + wind feed-forward), ablations, paired confidence intervals, a continuous-frequency (generalized-KYP) mixed-μ certificate of the *implemented* reduced backbone, a sampled-data and delay check, and a 20 kHz PWM check. Its tables are in [`round2/tables/RESULTS_ROUND2.md`](round2/tables/RESULTS_ROUND2.md). The folders `pmdc_hinf/` and `experiments/` below reproduce the earlier submission (IJIES 20266546) and are kept unchanged for traceability. The section "Reproduction status" refers to that earlier submission only.
+
 The package models a converter-fed PMDC pitch actuator. It synthesises the mixed-sensitivity H∞ speed controller and certifies it with a mixed-μ upper bound and a Routh–Hurwitz analysis. It also implements the Legendre-basis adaptive load-torque estimator with its compensation filter, and it reproduces every table and figure of the simulation study (Sections 2–5).
 
 ```
@@ -78,7 +80,7 @@ print(step_load_metrics(res)["dip"])                  # speed dip after the 0.15
 * **Pitch-rate profile.** The exact profile of Sec. 5.4 is not given in the manuscript. `scenarios.PROFILE` defines ramps between −40 and 80 rad/s.
 * **Measurement delay.** `SimParams.delay_current` selects whether the delay study delays the current channel as well as the speed channel (the default, as written in Sec. 5.1).
 
-## Reproduction status (code vs. manuscript)
+## Reproduction status (Round-1 code vs. Round-1 manuscript, IJIES 20266546)
 
 | Quantity | Manuscript | This code |
 |---|---|---|
