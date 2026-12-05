@@ -8,7 +8,7 @@ import os, sys, subprocess
 PY = sys.executable
 HERE = os.path.dirname(os.path.abspath(__file__)); RES = os.path.join(HERE, "results")
 MAIN = ["PI", "ADRC", "HINF", "AOSMC", "PIDOB", "ADRCFF", "HYB"]
-ABL = ["HYB_noW", "HYB_noI", "HYB_noA", "HYB_N0", "HYB_N1", "HYB_N5"]
+ABL = ["HYB_noC", "HYB_noW", "HYB_noI", "HYB_noA", "HYB_N0", "HYB_N1", "HYB_N5", "PILNN_noW", "PILNN"]
 def run(args, **env):
     e = dict(os.environ); e.update(env); e["PYTHONPATH"] = HERE + os.pathsep + e.get("PYTHONPATH", "")
     print(">>", " ".join(args), env or "", flush=True)
@@ -21,7 +21,7 @@ if mode in ("all", "eval"):
     run(["analysis2.py", "tuned2.json", "HYB"])         # certificate of the implemented backbone
     for b in ["E1", "E2", "E3", "E4", "E5"]:
         run(["eval2.py", b] + MAIN + ABL)                                           # protocol A
-        run(["eval2.py", b] + [k for k in MAIN if k != "HYB"], TUNED="tuned3.json", RES="res3")  # protocol B
+        run(["eval2.py", b] + [k for k in MAIN if k != "HYB"] + ["PILNN_noW", "PILNN"], TUNED="tuned3.json", RES="res3")  # protocol B
     run(["pareto2.py"] + MAIN)
     run(["pareto2.py"] + [k for k in MAIN if k not in ("HYB", "HINF")], TUNED="tuned3.json", RES="res3")
     run(["pwm_check.py"] + MAIN)

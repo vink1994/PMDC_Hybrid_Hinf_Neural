@@ -3,3 +3,5 @@ __pycache__/
 .venv/
 .pytest_cache/
 *.egg-info/
+RGSA_CSI_Net/
+RGSA_CSI_Netresults/

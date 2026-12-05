@@ -40,9 +40,9 @@
 | LADRC + wind FF | 0.355 ± 0.011 (p=9.5e-24) | -0.647 ± 0.013 (p=2.0e-27) | 0.119 ± 0.001 (p=1.1e-31) | 42.871 ± 1.343 (p=5.2e-24) | -1.618 ± 0.014 (p=2.4e-34) |
 
 
-### E2 32 physical-parameter corners (±20 %) + nominal: stable count and worst case over stable corners, protocol A
+### E2 32 physical-parameter corners (±20 %) + nominal: recovered count (|ω−40| < 4 rad/s over the last 0.3 s; otherwise a sustained oscillation bounded by the limits) and worst case over recovered corners, protocol A
 
-| Controller | Stable | Worst dip [rad/s] | Worst IAE load [rad] | Worst IAE step [rad] | Worst OS [%] |
+| Controller | Recovered | Worst dip [rad/s] | Worst IAE load [rad] | Worst IAE step [rad] | Worst OS [%] |
 |---|---|---|---|---|---|
 | Tuned PI | 33/33 | 8.929 | 1.169 | 1.846 | 14.754 |
 | Tuned LADRC | 31/33 | 6.253 | 0.465 | 1.390 | 14.499 |
@@ -66,17 +66,17 @@
 | Proposed H∞ + LNN | 2.078 ± 0.001 | 2.035 ± 0.001 | 7.377 ± 0.032 | 285.0 ± 19.2 | 138.5 ± 2.7 | 5.746 ± 0.208 |
 
 
-### E4 simultaneous ±20 % corners and gust (one common turbulence record), protocol A
+### E4 simultaneous ±20 % corners and gust (one common turbulence record; all runs bounded), protocol A
 
-| Controller | Bounded runs | Worst gust RMSE [rad/s] | Worst slew [V/s] |
-|---|---|---|---|
-| Tuned PI | 32/32 | 1.173 | 332.9 |
-| Tuned LADRC | 32/32 | 1.105 | 62.8 |
-| H∞ only | 32/32 | 0.706 | 565.6 |
-| AO-SMC [2026] | 32/32 | 1.618 | 170.3 |
-| PI + DOB | 32/32 | 0.698 | 388.2 |
-| LADRC + wind FF | 32/32 | 5.101 | 836.4 |
-| Proposed H∞ + LNN | 32/32 | 2.450 | 271.6 |
+| Controller | Median gust RMSE [rad/s] | Worst gust RMSE [rad/s] | Median slew [V/s] | Worst slew [V/s] |
+|---|---|---|---|---|
+| Tuned PI | 0.788 | 1.173 | 332.7 | 332.9 |
+| Tuned LADRC | 1.079 | 1.105 | 50.4 | 62.8 |
+| H∞ only | 0.594 | 0.706 | 565.1 | 565.6 |
+| AO-SMC [2026] | 1.592 | 1.618 | 170.0 | 170.3 |
+| PI + DOB | 0.612 | 0.698 | 383.8 | 388.2 |
+| LADRC + wind FF | 1.097 | 5.101 | 69.4 | 836.4 |
+| Proposed H∞ + LNN | 2.109 | 2.450 | 250.3 | 271.6 |
 
 
 ### E5 dip [rad/s] / IAE load [rad] versus measurement delay and noise (10 paired realisations; × = unbounded or not recovered), protocol A
@@ -193,16 +193,16 @@
 | LADRC + wind FF | 0.338 ± 0.012 (p=6.2e-23) | -0.265 ± 0.020 (p=8.9e-17) | 0.097 ± 0.002 (p=7.6e-26) | 23.364 ± 1.342 (p=4.8e-19) | -1.827 ± 0.015 (p=4.8e-35) |
 
 
-### E2 32 physical-parameter corners (±20 %) + nominal: stable count and worst case over stable corners, protocol B
+### E2 32 physical-parameter corners (±20 %) + nominal: recovered count (|ω−40| < 4 rad/s over the last 0.3 s; otherwise a sustained oscillation bounded by the limits) and worst case over recovered corners, protocol B
 
-| Controller | Stable | Worst dip [rad/s] | Worst IAE load [rad] | Worst IAE step [rad] | Worst OS [%] |
+| Controller | Recovered | Worst dip [rad/s] | Worst IAE load [rad] | Worst IAE step [rad] | Worst OS [%] |
 |---|---|---|---|---|---|
 | Tuned PI | 29/33 | 9.835 | 1.718 | 4.770 | 53.198 |
-| Tuned LADRC | 25/33 | 18.157 | 5.640 | 6.736 | 22.088 |
+| Tuned LADRC | 21/33 | 5.266 | 0.446 | 3.234 | 14.407 |
 | H∞ only | 33/33 | 4.149 | 0.697 | 1.596 | 43.290 |
 | AO-SMC [2026] | 33/33 | 7.900 | 0.709 | 1.563 | 15.313 |
 | PI + DOB | 31/33 | 10.219 | 2.124 | 9.312 | 64.967 |
-| LADRC + wind FF | 27/33 | 10.482 | 5.395 | 6.597 | 22.769 |
+| LADRC + wind FF | 25/33 | 6.158 | 1.614 | 2.586 | 14.474 |
 | Proposed H∞ + LNN | 33/33 | 5.283 | 0.782 | 1.744 | 8.596 |
 
 
@@ -219,17 +219,17 @@
 | Proposed H∞ + LNN | 2.078 ± 0.001 | 2.035 ± 0.001 | 7.377 ± 0.032 | 285.0 ± 19.2 | 138.5 ± 2.7 | 5.746 ± 0.208 |
 
 
-### E4 simultaneous ±20 % corners and gust (one common turbulence record), protocol B
+### E4 simultaneous ±20 % corners and gust (one common turbulence record; all runs bounded), protocol B
 
-| Controller | Bounded runs | Worst gust RMSE [rad/s] | Worst slew [V/s] |
-|---|---|---|---|
-| Tuned PI | 32/32 | 9.831 | 339.2 |
-| Tuned LADRC | 32/32 | 8.018 | 1726.3 |
-| H∞ only | 32/32 | 0.706 | 565.6 |
-| AO-SMC [2026] | 32/32 | 0.660 | 253.4 |
-| PI + DOB | 32/32 | 17.144 | 314.8 |
-| LADRC + wind FF | 32/32 | 7.955 | 1611.0 |
-| Proposed H∞ + LNN | 32/32 | 2.450 | 271.6 |
+| Controller | Median gust RMSE [rad/s] | Worst gust RMSE [rad/s] | Median slew [V/s] | Worst slew [V/s] |
+|---|---|---|---|---|
+| Tuned PI | 0.547 | 9.831 | 182.7 | 339.2 |
+| Tuned LADRC | 0.557 | 8.018 | 90.3 | 1726.3 |
+| H∞ only | 0.594 | 0.706 | 565.1 | 565.6 |
+| AO-SMC [2026] | 0.501 | 0.660 | 253.1 | 253.4 |
+| PI + DOB | 0.779 | 17.144 | 91.4 | 314.8 |
+| LADRC + wind FF | 0.602 | 7.955 | 84.2 | 1611.0 |
+| Proposed H∞ + LNN | 2.109 | 2.450 | 250.3 | 271.6 |
 
 
 ### E5 dip [rad/s] / IAE load [rad] versus measurement delay and noise (10 paired realisations; × = unbounded or not recovered), protocol B
@@ -301,17 +301,21 @@
 | Proposed H∞ + LNN | 3.770 / 3.770 | 0.347 / 0.347 | 2.036 / 2.036 | 0.34 |
 
 
-### Ablations of the proposed loop (same backbone and tuning; E1 and E3 protocols)
+### Ablations of the estimator on the proposed (H∞) backbone and on the PI + DOB backbone (same tuning; E1 and E3)
 
 | Variant | Dip [rad/s] | IAE load [rad] | Recovery [ms] | Gust RMSE [rad/s] | Load-estimate RMSE [N·m] | Wind slew [V/s] |
 |---|---|---|---|---|---|---|
 | Proposed H∞ + LNN | 3.769 ± 0.009 | 0.347 ± 0.001 | 40.3 ± 0.2 | 2.035 ± 0.001 | 0.0036 ± 0.0003 | 285.0 ± 19.2 |
+| backbone only (compensation off) | 8.963 ± 0.003 | 1.811 ± 0.000 | 999.9 ± 0.0 | 2.543 ± 0.017 | – | 219.2 ± 0.2 |
 | w/o wind input | 3.785 ± 0.009 | 0.349 ± 0.001 | 40.3 ± 0.2 | 2.036 ± 0.001 | 0.0023 ± 0.0000 | 203.5 ± 0.5 |
 | w/o current input | 3.773 ± 0.007 | 0.219 ± 0.001 | 20.1 ± 0.0 | 2.001 ± 0.001 | 0.0104 ± 0.0002 | 295.6 ± 21.4 |
 | w/o adaptation (frozen nominal map) | 9.001 ± 0.017 | 1.824 ± 0.002 | 999.9 ± 0.0 | 2.404 ± 0.012 | 0.0208 ± 0.0004 | 551.5 ± 1.2 |
 | N = 0 (constant) | 4.332 ± 0.008 | 0.397 ± 0.001 | 128.6 ± 38.8 | 2.042 ± 0.001 | 0.0020 ± 0.0000 | 204.7 ± 0.2 |
 | N = 1 (linear) | 4.242 ± 0.008 | 0.387 ± 0.001 | 56.3 ± 18.0 | 2.039 ± 0.001 | 0.0021 ± 0.0001 | 213.5 ± 3.2 |
 | N = 5 | 3.557 ± 0.010 | 0.334 ± 0.001 | 40.4 ± 0.2 | 2.034 ± 0.001 | 0.0058 ± 0.0007 | 419.8 ± 46.3 |
+| PI + DOB | 2.867 ± 0.010 | 0.141 ± 0.001 | 32.9 ± 2.6 | 0.576 ± 0.000 | 0.0054 ± 0.0000 | 384.4 ± 0.4 |
+| PI + Legendre estimator (N = 3, no wind) | 2.626 ± 0.009 | 0.136 ± 0.000 | 23.0 ± 2.7 | 0.575 ± 0.000 | – | 388.3 ± 0.7 |
+| PI + Legendre estimator (N = 3, wind) | 2.623 ± 0.009 | 0.136 ± 0.000 | 23.0 ± 2.7 | 0.575 ± 0.000 | – | 473.0 ± 23.3 |
 
 
 ### Robust-stability certificate of the implemented (reduced) backbone of the proposed loop

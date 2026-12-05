@@ -195,9 +195,9 @@ class PIDOB(HybridController):
     """Sensing-matched baseline: PI speed controller + the same current-and-speed load observer (N = 0,
     no wind input) and compensation filter as the proposed design."""
     name = "PI + DOB"
-    def __init__(self, Kp, Ki, Ts, n, cfg, Gamma, ell, tau_f):
+    def __init__(self, Kp, Ki, Ts, n, cfg, Gamma, ell, tau_f, N=0, use_wind=False):
         HinfController.__init__(self, _dummy_K(), Ts, n)
-        HybridController.__init__(self, _dummy_K(), Ts, n, cfg, N=0, Gamma=Gamma, ell=ell, tau_f=tau_f, use_wind=False)
+        HybridController.__init__(self, _dummy_K(), Ts, n, cfg, N=N, Gamma=Gamma, ell=ell, tau_f=tau_f, use_wind=use_wind)
         self.Kp = np.broadcast_to(np.asarray(Kp, float), (n,)).copy(); self.Ki = np.broadcast_to(np.asarray(Ki, float), (n,)).copy()
         self.I = np.zeros(n)
     def base(self, e): return self.Kp*e + self.I
