@@ -1,0 +1,14 @@
+{
+ "name": "HINF",
+ "tuning": "tuned2.json",
+ "nominal_max_re": -24.42686133546563,
+ "vertices_unstable": 0,
+ "samples_unstable": 0,
+ "max_re_vertices": -22.371004449474512,
+ "max_re_samples": -22.52003710187378,
+ "grid_peak": 0.8022514420144091,
+ "grid_w_peak": 1504.0335536380253,
+ "gkyp_covered": true,
+ "gkyp_beta_max": 0.890625,
+ "certified_physical_variation": 0.2191780821911834
+}

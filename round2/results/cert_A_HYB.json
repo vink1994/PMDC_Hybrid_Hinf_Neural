@@ -1,0 +1,14 @@
+{
+ "name": "HYB",
+ "tuning": "tuned2.json",
+ "nominal_max_re": -24.426955764040947,
+ "vertices_unstable": 0,
+ "samples_unstable": 0,
+ "max_re_vertices": -16.762248637200813,
+ "max_re_samples": -17.073825189661786,
+ "grid_peak": 0.6120172762117111,
+ "grid_w_peak": 43.530733647318876,
+ "gkyp_covered": true,
+ "gkyp_beta_max": 0.6484375,
+ "certified_physical_variation": 0.27826086956447393
+}

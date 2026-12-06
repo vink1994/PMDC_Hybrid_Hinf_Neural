@@ -1,0 +1,14 @@
+{
+ "name": "PI",
+ "tuning": "tuned2.json",
+ "nominal_max_re": -67.91158612465958,
+ "vertices_unstable": 0,
+ "samples_unstable": 0,
+ "max_re_vertices": -28.154449339420456,
+ "max_re_samples": -29.549546639628435,
+ "grid_peak": 0.6893700171957291,
+ "grid_w_peak": 75.7876886362593,
+ "gkyp_covered": true,
+ "gkyp_beta_max": 0.7421875,
+ "certified_physical_variation": 0.25196850393645026
+}

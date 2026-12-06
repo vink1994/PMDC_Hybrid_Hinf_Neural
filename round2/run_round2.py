@@ -19,6 +19,8 @@ if mode == "all":
     run(["tune3.py"])                                   # protocol B: same budget, representative tuning scenario
 if mode in ("all", "eval"):
     run(["analysis2.py", "tuned2.json", "HYB"])         # certificate of the implemented backbone
+    run(["cert_baselines.py", "tuned2.json", "A", "HYB", "PI", "ADRC", "HINF", "PIDOB", "PIDOB_PI"])   # same analysis for the baselines
+    run(["cert_baselines.py", "tuned3.json", "B", "PI", "ADRC", "PIDOB", "PIDOB_PI"])
     for b in ["E1", "E2", "E3", "E4", "E5"]:
         run(["eval2.py", b] + MAIN + ABL)                                           # protocol A
         run(["eval2.py", b] + [k for k in MAIN if k != "HYB"] + ["PILNN_noW", "PILNN"], TUNED="tuned3.json", RES="res3")  # protocol B

@@ -1,0 +1,14 @@
+{
+ "name": "PIDOB_PI",
+ "tuning": "tuned3.json",
+ "nominal_max_re": -13.843052392888517,
+ "vertices_unstable": 0,
+ "samples_unstable": 0,
+ "max_re_vertices": -6.18320543436306,
+ "max_re_samples": -7.219810131184159,
+ "grid_peak": 1.1631180047660392,
+ "grid_w_peak": 103.12831606721848,
+ "gkyp_covered": false,
+ "gkyp_beta_max": null,
+ "certified_physical_variation": null
+}

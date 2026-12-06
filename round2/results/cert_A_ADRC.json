@@ -1,0 +1,14 @@
+{
+ "name": "ADRC",
+ "tuning": "tuned2.json",
+ "nominal_max_re": -38.87621059833252,
+ "vertices_unstable": 0,
+ "samples_unstable": 0,
+ "max_re_vertices": -7.120492230492646,
+ "max_re_samples": -11.859510659552647,
+ "grid_peak": 1.6934625579045406,
+ "grid_w_peak": 244.32047621864868,
+ "gkyp_covered": false,
+ "gkyp_beta_max": null,
+ "certified_physical_variation": null
+}

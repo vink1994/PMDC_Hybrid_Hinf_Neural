@@ -31,6 +31,7 @@ pytest -q tests_round2.py       # quick checks (about 1 min)
 | `pwm_check.py` | E7: 20 kHz centre-aligned PWM bridge instead of the averaged converter |
 | `analysis2.py`, `mixedmu_lib.py` | Certificate of the **implemented order-4** backbone: generalized-KYP mixed-μ bands over [0, ∞), dense-grid cross-check, physical-box margin, sampled-data (ZOH + Tustin + delay) eigenvalue check, delay margin; exports the return-channel realisation, D/G multipliers and residuals |
 | `make_tables.py` | Builds `tables/RESULTS_ROUND2.md` from the JSON results |
+| `cert_baselines.py` | Applies the robust-stability analysis to every linear baseline loop (PI, LADRC, H∞ only, PI + DOB and its PI backbone) for both tuning protocols, and cross-checks the proposed backbone (`results/cert_<A|B>_<name>.json`) |
 | `make_figs2.py` | Builds Figs. 2–6 of the revised manuscript into `figs/` |
 | `analysis_poly2.py` | Routh–Hurwitz analysis, stability maps, return-channel gains and channel norms of the implemented backbone (`results/res_analysis_poly2_HYB.json`) |
 | `export_raw.py` | Re-runs the uncertainty tests and exports their raw trajectories (it checks that they reproduce the archived results), plus the turbulence records |
