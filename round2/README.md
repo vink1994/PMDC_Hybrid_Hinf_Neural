@@ -90,3 +90,14 @@ Every metric uses the true speed, not the noisy measurement. The sample period i
 - The raw files of the uncertainty tests contain every run. When `export_raw.py` re-simulates the E4 runs, it asserts that the archived RMSE values are reproduced.
 - The archived E1/E3 trajectories store the first realisation at 1 ms (E3) or 0.1 ms (E1) resolution. Any other realisation can be regenerated exactly with the seeds.
 - Tested with Python 3.13, numpy 2.x, scipy 1.1x, python-control 0.10, slycot 0.6, cvxpy 1.5+ (Clarabel). The scripts use only the standard library besides these packages and run on Linux and Windows.
+
+## Round-3 additions (minor revision)
+
+| File | Content |
+|---|---|
+| `ktau_check.py` | Sensitivity of the proposed loop to the compensation gain: the implemented approximate gain k_τ = R_a/K = 13.33 V/(N·m) versus the exact fixed-speed DC converter-input gain (R_a + r_L)/K = 14.17 V/(N·m), with unchanged protocol-A tuning, on the E1 and E3 scenarios, seeds and realisations. Run from `results/`: `python ../ktau_check.py` |
+| `results/res3_ktau.json` | Its output. Implemented gain: E1 dip 3.769 rad/s, recovery 40 ms, E3 gust-window RMSE 2.035 rad/s. Exact gain: 3.772 rad/s, 140 ms, 2.028 rad/s. The longer recovery time with the exact gain is a band-edge effect, not slower load rejection: the mean 5 ms moving-average error 20–50 ms after the load step is lower (0.65 vs 1.12 rad/s), but the faster return overshoots by up to 0.66 rad/s, just outside the ±0.6 rad/s recovery band (implemented gain: 0.54 rad/s) |
+
+All reported results of the manuscript use the implemented gain 13.33 V/(N·m) (`controllers.py`, `self.ktau = Ra/K`).
+
+The noise statement of Section 5.6 is computed from `results/res2_E5.json` (protocol A) and `results/res3_E5.json` (protocol B). It uses the unrounded mean dips of the seven controllers, at every delay at which all 10 runs recovered with both noise levels. The largest change from noise ×1 to ×3 is 0.027 rad/s under protocol A (tuned PI, 6 ms) and 0.049 rad/s under protocol B (tuned PI, 1 ms: 7.783 → 7.734 rad/s).
